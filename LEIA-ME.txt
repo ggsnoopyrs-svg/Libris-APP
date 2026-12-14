@@ -1,0 +1,27 @@
+LIBRIS — projeto inicial Android
+
+O que funciona nesta primeira versão:
+- Biblioteca local de livros
+- Importação de PDF e TXT pelo seletor de arquivos do Android
+- Leitura de TXT com ajuste de tamanho da fonte
+- Leitura de PDF página por página
+- Temas claro, sépia e escuro
+- Os arquivos importados ficam guardados dentro do aplicativo
+
+Como gerar o APK usando somente o celular:
+1. Baixe e extraia este ZIP.
+2. Entre em https://github.com e crie uma conta, se ainda não tiver.
+3. Crie um repositório novo chamado libris-app.
+4. Envie todos os arquivos e pastas deste projeto para o repositório (não envie apenas o ZIP).
+5. Abra a aba Actions do repositório.
+6. Se aparecer, toque em "I understand my workflows, go ahead and enable them".
+7. Abra "Build Libris APK" e toque em "Run workflow".
+8. Espere a execução terminar com marca verde.
+9. Abra a execução concluída, desça até Artifacts e baixe "Libris-debug-apk".
+10. Extraia o arquivo baixado. Dentro dele estará app-debug.apk.
+11. Toque no APK para instalar. Se o Android pedir, permita instalar apps desta origem.
+
+Observações:
+- Esta é uma primeira versão funcional, não uma cópia completa do Kindle.
+- Suporta PDF e TXT nesta versão. EPUB, sincronização na nuvem, loja e conta ficam para próximas versões.
+- O APK gerado pelo GitHub Actions é de teste (debug), adequado para instalar no seu aparelho.
